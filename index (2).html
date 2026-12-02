@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raion Traders | Tea &amp; Spice Traders, Coonoor</title>
+<meta name="description" content="Wholesale tea and spice supply from Coonoor, Nilgiris. Bulk and export enquiries welcome.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00271d;--g2:#173d32;--gold:#725b2c;--gl:#ffdea4;--gl2:#e1c38a;--bg:#f8faf3;--bg2:#f3f4ee;--bg3:#edefe8;--bg4:#e7e9e2;--tx:#414845;--ink:#191c19;--bd:rgba(193,200,196,.4);--serif:'Playfair Display',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);background:var(--bg);color:var(--tx);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 56px}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--g)}
+h2{font-weight:500;font-size:40px;line-height:1.2;letter-spacing:-.4px;margin:4px 0}
+h3{font-weight:600;font-size:22px;line-height:28px;letter-spacing:.22px}
+.lead{font-size:15px;line-height:1.63;letter-spacing:.15px}
+.sh{max-width:768px}.sh .lead{margin-top:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 28px;font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;border:1px solid transparent;cursor:pointer;font-family:var(--sans);min-height:34px;transition:opacity .2s}
+.btn:hover{opacity:.88}
+.b-dark{background:var(--g);color:var(--bg)}.b-light{background:var(--bg);color:var(--g)}
+.b-gold{background:var(--gl);color:#261900}
+.b-out{background:var(--g2);color:var(--bg);border-color:rgba(255,222,164,.8)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(248,250,243,.95);backdrop-filter:blur(12px);box-shadow:0 1px 8px rgba(0,0,0,.04)}
+.hd{height:80px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{position:relative;width:67px;height:71px;overflow:hidden;flex:none}
+.logo img{position:absolute;max-width:none;width:249.25%;height:128.2%;left:-77.61%;top:-7.06%}
+.bt b{display:block;font:600 22px/27px var(--serif);letter-spacing:-.55px;color:var(--g)}
+.bt span{font-size:10px;font-weight:700;letter-spacing:1px;color:var(--gold);text-transform:uppercase}
+nav{display:flex;gap:28px;align-items:center}
+nav a{font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--tx);padding-bottom:6px;border-bottom:2px solid transparent}
+nav a.on{font-size:16px;font-weight:700;letter-spacing:.8px;color:var(--g);border-color:var(--gold)}
+.mt{display:none;background:none;border:1px solid var(--bd);padding:10px;font-size:20px;color:var(--g);cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:720px;background:var(--g);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero>img,.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
+.hero:before{content:"";position:absolute;inset:0;background:rgba(0,39,29,.8);mix-blend-mode:multiply;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#00271d,rgba(0,39,29,.7) 50%,rgba(0,39,29,0));z-index:-1}
+.hero .in{max-width:672px;padding:60px 0}
+.tag{display:inline-flex;align-items:center;gap:4px;padding:5px 17px;background:rgba(248,250,243,.1);border:1px solid rgba(255,222,164,.4);backdrop-filter:blur(12px);color:var(--gl);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.hero h1{font-weight:500;font-size:56px;line-height:1.08;letter-spacing:-1.4px;color:var(--bg);margin:25px 0 16px}
+.hero p.s{font-size:18px;line-height:1.63;color:var(--bg4);max-width:576px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px;margin:30px 0 20px}
+.fn{display:flex;gap:4px;align-items:center;color:var(--gl2);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+/* trust */
+.trust{background:var(--bg2);border-bottom:1px solid var(--bd)}
+.tr{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:28px 56px 29px;max-width:1280px;margin:0 auto}
+.tr div{display:flex;gap:16px;align-items:center;padding:2px 8px 6px}.tr div+div{border-left:1px solid var(--bd)}
+.ic{width:40px;height:40px;display:grid;place-items:center;background:var(--bg3);border:1px solid rgba(114,91,44,.2);color:var(--gold);font-size:18px;flex:none}
+.tr small{display:block;font-size:10px;font-weight:700;letter-spacing:1.2px;color:var(--gold)}
+.tr b{font:600 16px/20px var(--serif);color:var(--g)}
+/* products */
+section{padding:48px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:48px 0}
+.card{background:var(--bg2);border:1px solid var(--bd);display:flex;flex-direction:column}
+.card .ph{position:relative;height:256px;background:var(--bg3);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .ph span{position:absolute;top:12px;left:12px;background:rgba(0,39,29,.9);color:var(--bg);font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:4px 8px}
+.card .bd{border-top:1px solid rgba(193,200,196,.3);padding:29px 28px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;flex:1}
+.card .t{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:4px}
+.card .t em{font-style:normal;font-size:10px;font-weight:700;letter-spacing:1px;color:var(--gold);text-transform:uppercase;text-align:left;max-width:92px}
+.card p{font-size:13px;line-height:1.63;letter-spacing:.26px}
+.card a{display:inline-flex;gap:4px;align-items:center;font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--g)}
+.cb{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--bg3);border:1px solid rgba(193,200,196,.5);padding:49px}
+.cb>div{display:flex;gap:16px;align-items:center}
+.cb .ic{width:48px;height:48px;background:var(--g);color:var(--gl);border-color:rgba(114,91,44,.3);font-size:20px}
+.cb h4{font-weight:600;font-size:22px;line-height:28px}.cb p{font-size:13px;line-height:20px}
+/* about */
+.about{background:var(--bg4);border-block:1px solid var(--bd)}
+.ab{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}
+.fr{background:var(--bg);border:1px solid rgba(114,91,44,.4);padding:13px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 1px rgba(0,0,0,.05)}
+.fr .im{height:480px;background:var(--bg3);overflow:hidden}.fr img{width:100%;height:100%;object-fit:cover}
+.seal{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:13px;background:var(--bg2);border:1px solid var(--bd);font-size:10px;font-weight:700}
+.seal span:first-child{display:flex;gap:6px;align-items:center;color:var(--g);letter-spacing:.5px}.seal span:last-child{color:var(--gold);letter-spacing:1.2px}
+.ab .tx{padding-left:16px}.ab .tx .eyebrow{display:flex;align-items:center;gap:4px}.ab .tx .eyebrow:before{content:"";width:24px;height:1px;background:var(--gold)}
+.ab h2{letter-spacing:-1px;line-height:1.25;margin:16px 0 20px}
+.ab p{margin-bottom:15px}.ab p.k{font-weight:600;color:var(--g)}
+/* why */
+.why{background:var(--g)}.why h2,.why h3{color:var(--bg)}.why .eyebrow{color:var(--gl)}.why .lead{color:var(--bg4)}
+.f4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:48px;padding-top:29px;border-top:1px solid rgba(40,78,66,.4)}
+.f4 .ic{width:48px;height:48px;background:var(--g2);color:var(--gl);border-color:rgba(255,222,164,.4);font-size:22px;margin-bottom:8px}
+.f4 h3{margin:8px 0 8px}.f4 p{font-size:13px;line-height:1.63;letter-spacing:.26px;color:var(--bg4)}
+/* reach */
+.rc{display:grid;grid-template-columns:7fr 5fr;gap:28px;align-items:center;margin-top:48px}
+.hub{background:var(--bg3);border:1px solid rgba(193,200,196,.5);padding:29px}
+.hub .hh{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-bottom:9px;border-bottom:1px solid var(--bd);margin-bottom:8px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.hub .hh span:first-child{display:flex;gap:4px;align-items:center;color:var(--g)}.hub .hh span:first-child:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.map{background:#fff;border:1px solid rgba(193,200,196,.3)}.map svg{width:100%;height:auto;display:block}
+.hub .ft{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:10px;font-weight:700;letter-spacing:1.2px}.hub .ft span:last-child{color:var(--gold)}
+.sc{display:flex;flex-direction:column;gap:16px}
+.sc>div{padding:29px;border:1px solid var(--bd);background:var(--bg2)}
+.sc .eyebrow{display:flex;gap:4px;align-items:center}
+.sc h3{margin:3px 0}.sc p{font-size:15px;line-height:1.63;letter-spacing:.15px}
+.sc .ok{display:flex;gap:8px;align-items:center;padding-top:13px;font-size:10px;font-weight:700;letter-spacing:1.2px;color:var(--ink)}
+.sc .dk{background:var(--g);border-color:rgba(255,222,164,.4)}.sc .dk .eyebrow{color:var(--gl)}.sc .dk h3{color:var(--bg)}.sc .dk p{color:var(--bg4);padding-bottom:13px}
+/* contact */
+.ct{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+.cl{background:var(--g);border:1px solid rgba(255,222,164,.5);padding:49px;display:flex;flex-direction:column;gap:28px;color:var(--bg4)}
+.cl .eyebrow{color:var(--gl)}.cl h2{color:var(--bg);line-height:1.25;letter-spacing:-.4px}
+.cl .det{border-top:1px solid rgba(40,78,66,.4);padding-top:29px;display:flex;flex-direction:column;gap:16px}
+.cl .det div{display:flex;gap:8px}.cl .det .ic{width:32px;height:32px;background:var(--g2);color:var(--gl);border-color:rgba(114,91,44,.3);font-size:15px}
+.cl .det small{display:block;font-size:10px;font-weight:700;letter-spacing:1.2px;color:var(--gl);text-transform:uppercase}
+.cl .det span{font-size:13px;line-height:20px;color:var(--bg);letter-spacing:.26px}
+.fm{background:#fff;border:1px solid rgba(193,200,196,.6);padding:49px}
+.fm .hd2{border-bottom:1px solid var(--bd);padding:7px 0 9px;margin-bottom:28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px 16px;margin-bottom:16px}
+.fld label{display:block;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--tx);margin-bottom:4px}
+.fld input{width:100%;background:var(--bg);border:1px solid rgba(193,200,196,.8);padding:12px 17px 13px;font:400 15px/1.3 var(--sans);letter-spacing:.15px;color:var(--ink);border-radius:0}
+.fld input::placeholder{color:#9ca3af}
+.fld input[aria-invalid=true]{border-color:#ba1a1a}
+.err{display:block;min-height:16px;margin-top:4px;font-size:12px;color:#ba1a1a}
+.fm .btn{width:100%;border-color:var(--gold);padding:9px 29px}.fm .btn[disabled]{opacity:.65;cursor:wait}
+.st{margin:0 0 16px;padding:12px 16px;font-size:14px;line-height:1.5;display:none}
+.st.ok{display:block;background:#e6f2e9;border:1px solid #9cc7a6;color:#0f3d1f}.st.bad{display:block;background:#fdecec;border:1px solid #e4a3a3;color:#7a1212}
+.fm .ft2{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px;padding-top:17px;border-top:1px solid var(--bd);font-size:13px}
+.fm .ft2 span{display:flex;gap:4px;align-items:center}.fm .ft2 a{font-weight:700;color:var(--g);text-decoration:underline}
+/* faq */
+.faq{background:var(--bg2);border-top:1px solid var(--bd)}.faq .sh{margin:0 auto 48px;text-align:center}
+.al{max-width:784px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.ai{background:var(--bg);border:1px solid rgba(193,200,196,.5)}
+.ai button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px;background:none;border:0;cursor:pointer;text-align:left;font:500 18px/27px var(--serif);color:var(--g)}
+.ai button .i{color:var(--gold);font-size:14px;transition:transform .2s}.ai button[aria-expanded=true] .i{transform:rotate(45deg)}
+.ai .pn{padding:0 16px 16px;font-size:15px;line-height:1.63}
+/* final cta */
+.cta{position:relative;isolation:isolate;background:var(--g);text-align:center;padding:48px 0;overflow:hidden}
+.cta:before{content:"";position:absolute;inset:0;background:rgba(0,39,29,.9);mix-blend-mode:multiply;z-index:-2}
+.cta:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#00271d,rgba(0,39,29,.8) 50%,rgba(0,39,29,.9));z-index:-1}
+.cta .bx{width:40px;height:40px;margin:0 auto 20px;border:1px solid rgba(255,222,164,.5);display:grid;place-items:center;color:var(--gl)}
+.cta h2{color:var(--bg);letter-spacing:-1px;max-width:760px;margin:0 auto 20px;padding-top:0}
+.cta p{font-size:18px;line-height:1.63;color:var(--bg4);max-width:640px;margin:0 auto}
+.cta .ctas{justify-content:center;margin:24px 0 0}.cta .btn{padding:8px 48px}
+.cta .b-out2{border-color:var(--bg4);color:var(--bg)}
+.cta .fn{justify-content:center;padding-top:16px;color:var(--gl2)}
+/* footer */
+footer{background:var(--g);padding:48px 0 28px;color:var(--bg4)}
+.fg{display:grid;grid-template-columns:repeat(4,1fr);gap:48px;padding-bottom:48px}
+.fg h3{color:var(--gl);border-bottom:1px solid #284e42;padding-bottom:5px;margin-bottom:12px}
+.fg li{list-style:none;font-size:13px;line-height:20px;letter-spacing:.26px;margin-bottom:4px}.fg li a:hover{color:var(--gl)}
+.fg p{font-size:13px;line-height:1.63;letter-spacing:.26px}
+.fb{display:flex;gap:8px;align-items:center;margin-bottom:15px}
+.fb b{font:600 22px/28px var(--serif);letter-spacing:2.2px;color:var(--bg)}
+.fb .logo{width:55px;height:50px}.fb .logo img{width:203.93%;height:123.07%;left:-51.43%;top:-3.1%}
+.est{display:flex;gap:4px;align-items:center;margin-top:16px;color:var(--gl);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.fg li.c{display:flex;gap:4px;align-items:flex-start}.fg li.c .i{margin-top:4px;flex:none}
+.bt2{border-top:1px solid rgba(40,78,66,.4);padding-top:29px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.bt2 div{display:flex;gap:16px;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}.bt2 div i{font-style:normal;color:var(--gl)}
+/* whatsapp */
+.wa{position:fixed;right:32px;bottom:32px;z-index:60;display:flex;gap:4px;align-items:center;background:var(--g2);border:1px solid var(--gold);border-radius:9999px;padding:9px 17px;color:#fff;font-size:12px;font-weight:600;letter-spacing:.3px;box-shadow:0 4px 8px rgba(0,39,29,.3)}
+/* responsive */
+@media(max-width:1024px){
+.wrap{padding:0 32px}.tr{padding:24px 32px;grid-template-columns:repeat(2,1fr)}.tr div:nth-child(3){border-left:0}
+.grid3{grid-template-columns:repeat(2,1fr)}.f4{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:repeat(2,1fr);gap:32px}
+.ab,.rc,.ct{grid-template-columns:1fr}.hero h1{font-size:46px}
+.mt{display:block}nav{display:none;position:absolute;top:80px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;gap:16px;padding:20px 32px;border-top:1px solid var(--bd);box-shadow:0 8px 12px rgba(0,0,0,.06)}
+nav.open{display:flex}nav a.on{font-size:12px}}
+@media(max-width:640px){
+.wrap{padding:0 20px}.hd{height:72px}.logo{width:54px;height:57px}.bt b{font-size:18px}.bt span{font-size:8px;letter-spacing:.6px}
+.hero{min-height:0}.hero h1{font-size:34px;letter-spacing:-.8px}.hero p.s{font-size:16px}
+.tr{grid-template-columns:1fr;padding:20px}.tr div+div{border-left:0;border-top:1px solid var(--bd)}
+h2{font-size:30px}.grid3,.f4,.fg,.row{grid-template-columns:1fr}.cb,.cl,.fm{padding:28px 20px}
+.fr .im{height:340px}.cta p,.cta .fn{font-size:16px}.cta .btn{padding:8px 24px}.cta .fn{font-size:9px}
+.ai button{font-size:16px}.wa{right:16px;bottom:16px}.hero .fn{font-size:9px;align-items:flex-start}
+.cta .ctas .btn,.hero .ctas .btn{width:100%}nav{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="mtn" viewBox="0 0 24 24"><path d="M3 18l6-9 4 6 3-4 5 7z"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M5 11h14l-2 8H7zM9 8c0-2 1.5-3 3-4 1.5 1 3 2 3 4"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M4 6h16v4H4zM5 10v9h14v-9M10 14h4"/></symbol>
+<symbol id="plane" viewBox="0 0 24 24"><path d="M3 15l18-9-4 14-5-4-3 3v-5z"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+<symbol id="truck" viewBox="0 0 24 24"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="1.5"/><circle cx="16" cy="18" r="1.5"/></symbol>
+<symbol id="anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M6 12H4a8 8 0 0016 0h-2M8 11h8"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path d="M6 3h4l2 5-2.5 1.5a11 11 0 005 5L16 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 013-2z"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><path d="M6 11h12v9H6zM8 11V8a4 4 0 018 0v3"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+<symbol id="bld" viewBox="0 0 24 24"><path d="M5 21V8l7-4 7 4v13M9 21v-5h6v5M9 11h6"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8z"/></symbol>
+<symbol id="shp" viewBox="0 0 24 24"><path d="M12 4l4 7H8zM4 14h6v6H4z"/><circle cx="17" cy="17" r="3"/></symbol>
+<symbol id="net" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><circle cx="12" cy="4" r="1.5"/><circle cx="20" cy="12" r="1.5"/><circle cx="12" cy="20" r="1.5"/><circle cx="4" cy="12" r="1.5"/><path d="M12 6v4M18 12h-4M12 18v-4M6 12h4"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="M8 4h8v3H8zM6 6h12v15H6zM9 14l2 2 4-4"/></symbol>
+<symbol id="hand" viewBox="0 0 24 24"><path d="M3 12l4-4 5 2 4-2 5 4-8 8z"/></symbol>
+<symbol id="cmp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 5-4 1 2-5z"/></symbol>
+<symbol id="lotus" viewBox="0 0 24 24"><path d="M12 5c2 3 2 6 0 9-2-3-2-6 0-9zM5 11c3 0 5 2 7 5M19 11c-3 0-5 2-7 5"/></symbol>
+</defs></svg>
+
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#top" aria-label="Raion Traders, home">
+   <span class="logo"><img src="assets/logo.png" alt=""></span>
+   <span class="bt"><b>RAION TRADERS</b><span>Tea &amp; Spice Traders • Coonoor</span></span>
+  </a>
+  <button class="mt" id="mt" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#plus"/></svg></button>
+  <nav id="nav" aria-label="Main">
+   <a class="on" href="#top">Home</a><a href="#about">About Us</a><a href="#products">Our Products</a><a href="#reach">Our Reach</a><a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="assets/hero.png" alt="">
+ <div class="wrap" style="width:100%"><div class="in">
+  <span class="tag"><svg class="i"><use href="#pin"/></svg>Rooted in Coonoor, Nilgiris</span>
+  <h1>From the Hills of Nilgiris to Markets Across the World.</h1>
+  <p class="s">Bringing you a carefully sourced range of teas and spices from the rich landscapes of India. From everyday essentials to distinctive varieties, we supply quality products in bulk to businesses that value good products and dependable partnerships.</p>
+  <div class="ctas"><a class="btn b-light" href="#products">Explore our products</a><a class="btn b-out" href="#contact">Get a wholesale quote</a></div>
+  <p class="fn"><svg class="i"><use href="#globe"/></svg>Wholesale supply across India • International trade enquiries welcome</p>
+ </div></div>
+</section>
+
+<div class="trust"><div class="tr">
+ <div><span class="ic"><svg class="i"><use href="#mtn"/></svg></span><span><small>01</small><b>Based in Coonoor, Nilgiris</b></span></div>
+ <div><span class="ic"><svg class="i"><use href="#cup"/></svg></span><span><small>02</small><b>Diverse Tea &amp; Spice Range</b></span></div>
+ <div><span class="ic"><svg class="i"><use href="#box"/></svg></span><span><small>03</small><b>Wholesale Business Supply</b></span></div>
+ <div><span class="ic"><svg class="i"><use href="#plane"/></svg></span><span><small>04</small><b>Growing Global Reach</b></span></div>
+</div></div>
+
+<section id="products"><div class="wrap">
+ <div class="sh"><p class="eyebrow">Our Product Range</p><h2>A World of Tea &amp; Spices, All in One Place.</h2>
+ <p class="lead">Every business has its own preferences, and every market has its own taste. That’s why we bring together a diverse selection of teas and spices to meet different requirements. Explore our range and find the right products for your business.</p></div>
+ <div class="grid3">
+  <article class="card"><div class="ph"><img src="assets/black-tea.png" alt="Artisanal loose leaf black tea, orthodox whole leaf grade"><span>Grade: Orthodox &amp; CTC</span></div><div class="bd"><div><div class="t"><h3>Black Tea</h3><em>Loose &amp; Bulk</em></div><p>From everyday blends to distinctive loose-leaf varieties, explore black teas suited to different preferences and market requirements.</p></div><a href="#contact">Enquire about this category <svg class="i"><use href="#arr"/></svg></a></div></article>
+  <article class="card"><div class="ph"><img src="assets/green-tea.png" alt="Fresh green tea leaves and silver needles"><span>High-Elevation Flushes</span></div><div class="bd"><div><div class="t"><h3>Green Tea</h3><em>Estate Lots</em></div><p>A refreshing selection of green tea varieties for businesses looking to expand their product offerings with clean, high-grown flavor profiles.</p></div><a href="#contact">Enquire about this category <svg class="i"><use href="#arr"/></svg></a></div></article>
+  <article class="card"><div class="ph"><img src="assets/specialty-tea.png" alt="Wooden tea chest with specialty silver tip teas"><span>Reserve Sourcing</span></div><div class="bd"><div><div class="t"><h3>Specialty &amp; Other Teas</h3><em>Micro-batches</em></div><p>Discover additional tea varieties and specialty options, including silver tips, white teas, and estate selections to suit bespoke sourcing.</p></div><a href="#contact">Enquire about this category <svg class="i"><use href="#arr"/></svg></a></div></article>
+  <article class="card"><div class="ph"><img src="assets/whole-spices.png" alt="Whole spices in brass scoops"><span>Malabar &amp; Nilgiri Hills</span></div><div class="bd"><div><div class="t"><h3>Whole Spices</h3><em>Grade 1 Whole</em></div><p>A diverse selection of whole spices, including green cardamom, cloves, true cinnamon, Tellicherry black pepper, and more, graded for uniform aroma.</p></div><a href="#contact">Enquire about this category <svg class="i"><use href="#arr"/></svg></a></div></article>
+  <article class="card"><div class="ph"><img src="assets/ground-spices.png" alt="Vibrant ground Indian spices in terracotta bowls"><span>Bulk Industrial Milled</span></div><div class="bd"><div><div class="t"><h3>Ground Spices</h3><em>Pure Powders</em></div><p>Explore widely used spice powders and freshly ground varieties suitable for wholesale supply, food production, and retail repackaging.</p></div><a href="#contact">Enquire about this category <svg class="i"><use href="#arr"/></svg></a></div></article>
+  <article class="card"><div class="ph"><img src="assets/custom-spices.png" alt="Specialty spices on a wooden board"><span>Custom Consignments</span></div><div class="bd"><div><div class="t"><h3>Specialty Spices &amp; More</h3><em>Bespoke Sourcing</em></div><p>Looking for something specific? Enquire about additional spice varieties, wild-harvested Nilgiri botanical aromatics, and customized sourcing options.</p></div><a href="#contact">Enquire about this category <svg class="i"><use href="#arr"/></svg></a></div></article>
+ </div>
+ <div class="cb"><div><span class="ic"><svg class="i"><use href="#clip"/></svg></span><span><h4>Looking for a specific variety or bulk quantity?</h4><p>We coordinate directly with tea estates and spice cultivators for bespoke commercial lots.</p></span></div><a class="btn b-dark" href="#contact">Enquire about products</a></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap"><div class="ab">
+ <div class="fr"><div class="im"><img src="assets/about.png" alt="Hands sifting dried tea leaves beside an old tea-processing machine"></div>
+  <div class="seal"><span><svg class="i"><use href="#cmp"/></svg>11.3530° N, 76.7959° E</span><span>1,850m AMSL • COONOOR</span></div></div>
+ <div class="tx"><p class="eyebrow">Our Story</p><h2>A Trading Tradition Rooted in the Nilgiris.</h2>
+  <p class="lead">Based in Coonoor, in the beautiful Nilgiri Hills of Tamil Nadu, we are a tea and spice trading business built around a simple idea: making quality products accessible to businesses across different markets.</p>
+  <p class="lead">The Nilgiris have long been associated with tea, and our location gives us a close connection to one of India’s well-known tea-growing regions. Alongside tea, we bring together a diverse range of spices to serve the varied needs of wholesale buyers.</p>
+  <p class="lead">Our business is focused on understanding what our customers need, identifying suitable products and building dependable supply relationships. Through a network of producers, manufacturers, suppliers and trading partners, we work to meet different product and quantity requirements.</p>
+  <p class="lead">Today, our supply network extends across India, and we are taking the next step towards international markets through exports.</p>
+  <p class="lead k">For us, business is not simply about supplying products. It’s about building relationships that last.</p>
+  <a class="btn b-dark" href="#why">Get to know us <svg class="i"><use href="#arr"/></svg></a></div>
+</div></div></section>
+
+<section class="why" id="why"><div class="wrap">
+ <div class="sh"><p class="eyebrow">Why Choose Us</p><h2>More Than a Supplier. A Trading Partner You Can Count On.</h2><p class="lead">We combine geographical proximity to key cultivation belts with professional commodity desk coordination to simplify trade across borders.</p></div>
+ <div class="f4">
+  <div><span class="ic"><svg class="i"><use href="#shp"/></svg></span><h3>Diverse Product Selection</h3><p>Access a wide range of tea and spice varieties through our trading and sourcing network.</p></div>
+  <div><span class="ic"><svg class="i"><use href="#net"/></svg></span><h3>Multiple Sourcing Channels</h3><p>We work with different suppliers, manufacturers and trading partners to explore suitable product options.</p></div>
+  <div><span class="ic"><svg class="i"><use href="#clip"/></svg></span><h3>Wholesale-Focused Supply</h3><p>Our business is built around bulk requirements and the needs of wholesale buyers.</p></div>
+  <div><span class="ic"><svg class="i"><use href="#hand"/></svg></span><h3>Business Relationships That Last</h3><p>We value clear communication, dependable coordination and long-term trading relationships.</p></div>
+ </div>
+</div></section>
+
+<section id="reach" style="border-bottom:1px solid var(--bd)"><div class="wrap">
+ <div class="sh"><p class="eyebrow">Logistics &amp; Distribution</p><h2>From the Nilgiris to Markets Beyond.</h2><p class="lead">Based in Coonoor, we work with wholesale buyers across India and are exploring opportunities to take our tea and spice offerings into international markets.</p></div>
+ <div class="rc">
+  <div class="hub"><div class="hh"><span>Coonoor Commercial Trade Hub</span><span style="color:var(--tx)">Domestic • Global Dispatch</span></div>
+   <div class="map"><svg viewBox="0 0 610 318" role="img" aria-label="Route map from the Coonoor hub to domestic regions and export corridors" font-family="Manrope,sans-serif">
+    <g fill="none" stroke="#c1c8c4" stroke-dasharray="3 5" opacity=".7"><circle cx="205.5" cy="228.6" r="39.7"/><circle cx="205.5" cy="228.6" r="99.4"/><circle cx="205.5" cy="228.6" r="178.9"/></g>
+    <g stroke="#725b2c" stroke-width="1.5" stroke-dasharray="3 3" fill="none"><path d="M205.5 228.6L165.7 139.1M205.5 228.6L225.3 69.6M205.5 228.6L364.5 119.2M205.5 228.6L294.9 198.7M205.5 228.6L155.8 268.3"/></g>
+    <g fill="none" stroke="#173d32" stroke-width="2"><path d="M66 179Q140 215 205.5 228.6"/><path d="M205.5 228.6Q350 262 484 258"/><path d="M205.5 228.6Q380 190 543 159"/></g>
+    <g fill="#725b2c"><circle cx="165.7" cy="139.1" r="4"/><circle cx="225.3" cy="69.6" r="4"/><circle cx="364.5" cy="119.2" r="4"/><circle cx="294.9" cy="198.7" r="4"/><circle cx="155.8" cy="268.3" r="4"/></g>
+    <circle cx="205.5" cy="228.6" r="6" fill="#00271d" stroke="#ffdea4" stroke-width="2"/>
+    <g font-size="9.9" fill="#414845"><text x="106" y="133">Mumbai / West</text><text x="235" y="71.5">Delhi NCR / North</text><text x="376" y="122">East / Kolkata</text><text x="305" y="201">Chennai Port</text><text x="86" y="272">Cochin Port</text></g>
+    <g font-size="9.9" font-weight="600" fill="#173d32"><text x="46.5" y="168">Europe / MENA →</text><text x="464" y="277">Far East &amp; Pacific →</text></g>
+    <text x="217.4" y="233" font-size="10.9" font-weight="700" letter-spacing="1" fill="#173d32">COONOOR HQ</text></svg></div>
+   <div class="ft"><span>Proximity to Cochin &amp; Tuticorin container terminals</span><span>Rail &amp; Road freight hubs connected</span></div></div>
+  <div class="sc">
+   <div><p class="eyebrow"><svg class="i"><use href="#truck"/></svg>Domestic Trade</p><h3>National Supply Lines</h3><p>Wholesale trading and supply enquiries from businesses across India. We coordinate bulk shipments, containerized transport, and regular parcel consignments to major domestic commercial centers.</p><p class="ok"><svg class="i"><use href="#ok"/></svg>All Tier 1 &amp; Tier 2 wholesale mandis served</p></div>
+   <div class="dk"><p class="eyebrow"><svg class="i"><use href="#anchor"/></svg>Export Operations</p><h3>Global Export Corridors</h3><p>Interested in sourcing Indian tea and spices for your international market? Let’s start a conversation regarding batch specifications, phytosanitary certificates, and export logistics.</p><a class="btn b-gold" href="#contact" style="padding:8px 16px">Discuss export enquiries</a></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="ct">
+ <div class="cl"><div><p class="eyebrow">B2B Trade Registry</p><h2>Looking for a Reliable Tea &amp; Spice Supplier?</h2>
+  <p class="lead" style="margin-top:8px">Whether you’re a wholesaler, distributor, retailer, manufacturer or an international buyer, we’d be happy to hear from you. Tell us what you’re looking for, and let’s explore how we can work together.</p></div>
+  <div class="det">
+   <div><span class="ic"><svg class="i"><use href="#bld"/></svg></span><span><small>Trade Office</small><span>Mount Pleasant<br>Opp. E. B. Office<br>Coonoor - 643102</span></span></div>
+   <div><span class="ic"><svg class="i"><use href="#mail"/></svg></span><span><small>Electronic Dispatch</small><a href="mailto:raiontraderscnr@gmail.com"><span>raiontraderscnr@gmail.com</span></a></span></div>
+   <div><span class="ic"><svg class="i"><use href="#chat"/></svg></span><span><small>Instant Wholesale Desk (WhatsApp)</small><a href="https://wa.me/919489135189"><span>+91 9489135189</span></a></span></div>
+  </div></div>
+ <div class="fm"><div class="hd2"><p class="eyebrow">Consignment Specification Request</p><h3>Submit Wholesale Quotation Enquiry</h3></div>
+  <form id="enq" novalidate>
+   <div class="row">
+    <div class="fld"><label for="f-name">Full Name *</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="e.g. S. Ramanathan" maxlength="100" required aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+    <div class="fld"><label for="f-email">Email Address *</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="procurement@company.com" maxlength="254" required aria-describedby="e-email"><span class="err" id="e-email"></span></div>
+   </div>
+   <div class="row">
+    <div class="fld"><label for="f-phone">Phone / WhatsApp Number *</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" maxlength="20" required aria-describedby="e-phone"><span class="err" id="e-phone"></span></div>
+    <div class="fld"><label for="f-city">Destination City *</label><input id="f-city" name="destinationCity" type="text" autocomplete="address-level2" placeholder="e.g. Ahmedabad, India / Hamburg, Germany" maxlength="100" required aria-describedby="e-city"><span class="err" id="e-city"></span></div>
+   </div>
+   <div class="st" id="st" role="status" aria-live="polite"></div>
+   <button class="btn b-dark" id="sb" type="submit"><span id="sbt">Send Wholesale Enquiry</span> <svg class="i"><use href="#send"/></svg></button>
+  </form>
+  <div class="ft2"><span><svg class="i"><use href="#lock"/></svg>Confidential trade pricing protected.</span><a href="https://wa.me/919489135189">Prefer WhatsApp? Reach us directly →</a></div>
+ </div>
+</div></div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+ <div class="sh"><p class="eyebrow">Clarifications</p><h2>Questions Before We Get Started?</h2><p class="lead">Here is how our trade desk operates for commodity quotations, sample consignments, and domestic and global distribution.</p></div>
+ <div class="al" id="al"></div>
+</div></section>
+
+<section class="cta"><img src="assets/final-cta.png" alt=""><div class="wrap">
+ <div class="bx"><svg class="i"><use href="#lotus"/></svg></div>
+ <h2>Good Products. Strong Partnerships. New Opportunities.</h2>
+ <p>Whether you’re sourcing tea, spices or both, we’d love to understand your requirements and explore how we can work together.</p>
+ <div class="ctas"><a class="btn b-gold" href="#contact">Start a business enquiry</a><a class="btn b-out2" href="#products">Explore our products</a></div>
+ <p class="fn">RAION TRADERS. • Mount Pleasant, Coonoor, Nilgiris •</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="fg">
+  <div><div class="fb"><span class="logo"><img src="assets/logo.png" alt=""></span><b>RAION<br>TRADERS</b></div><p>Based in Coonoor, Nilgiris, we bring together a diverse range of tea and spices for wholesale buyers across India and beyond.</p><p class="est"><svg class="i"><use href="#ok"/></svg>Established Nilgiris 1886</p></div>
+  <div><h3>Navigation</h3><ul><li><a href="#top">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Our Products</a></li><li><a href="#reach">Our Reach</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h3>Product Registry</h3><ul><li>Black Tea (Orthodox &amp; CTC)</li><li>High-Elevation Green Tea</li><li>Specialty Silver &amp; White Tips</li><li>Estate Whole Spices</li><li>Single-Origin Ground Spices</li><li>Bulk Syndicate Sourcing</li></ul></div>
+  <div><h3>Trade Desks</h3><ul>
+   <li class="c"><svg class="i"><use href="#pin"/></svg>Mount Pleasant, Coonoor, Nilgiris District, Tamil Nadu 643101, India</li>
+   <li class="c"><svg class="i"><use href="#tel"/></svg><a href="tel:+919489135189">+91 9489135189</a></li>
+   <li class="c"><svg class="i"><use href="#mail"/></svg><a href="mailto:trade@nilgiritrading.co">raiontraderscnr@gmail.com/a></li>
+   <li class="c"><svg class="i"><use href="#chat"/></svg><a href="https://wa.me/919489135189">WhatsApp: +91 9489135189 </a></li></ul></div>
+ </div>
+ <div class="bt2"><span>© 2026 Raion Traders. Bulk &amp; Export Supplies. High-Altitude Estate Lots.</span><div><a href="#">Privacy Policy</a><i>•</i><a href="#">Terms of Trade</a></div></div>
+</div></footer>
+
+<a class="wa" href="https://wa.me/919489135189" aria-label="Chat with the Trade Desk on WhatsApp"><svg class="i" style="font-size:17px"><use href="#chat"/></svg>Trade Desk WhatsApp</a>
+
+<script>
+(function(){
+'use strict';
+/* ---- Config ---- */
+var ENDPOINT='https://script.google.com/macros/s/AKfycbwkV6zbHZUWM3H7dbzzv9zUFWiGrIA0IL8YMJWdq1AU3T55ETTXJp2u2YcF53XS_yym9Q/exec';
+var SUBMIT_MODE='fetch'; // 'fetch' (reads the JSON reply) or 'iframe' (postMessage fallback if the browser blocks fetch)
+var TIMEOUT_MS=20000;
+
+/* ---- Mobile menu ---- */
+var nav=document.getElementById('nav'),mt=document.getElementById('mt');
+mt.addEventListener('click',function(){var o=nav.classList.toggle('open');mt.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');mt.setAttribute('aria-expanded','false')}});
+
+/* ---- FAQ accordion (questions from Figma; answer text is not in the design) ---- */
+var Q=['What products do you deal in?','Do you supply products in bulk?','Do you supply outside Coonoor and the Nilgiris?','Do you accept international orders?','Can I enquire about a specific variety?','How do I get wholesale pricing?','Can I request product samples?','Do you offer customised packaging?','How can I place an order?','How can I become a regular buyer or distributor?'];
+var al=document.getElementById('al');
+Q.forEach(function(q,n){
+ var d=document.createElement('div');d.className='ai';
+ d.innerHTML='<h3 style="font:inherit;letter-spacing:0"><button type="button" aria-expanded="false" aria-controls="a'+n+'" id="q'+n+'"><span></span><svg class="i"><use href="#plus"/></svg></button></h3><div class="pn" id="a'+n+'" role="region" aria-labelledby="q'+n+'" hidden><p data-faq-answer></p></div>';
+ d.querySelector('span').textContent=(n+1)+'. '+q;
+ d.querySelector('button').addEventListener('click',function(){var b=this,p=document.getElementById('a'+n),o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);p.hidden=o});
+ al.appendChild(d);
+});
+
+/* ---- Enquiry form ---- */
+var form=document.getElementById('enq'),btn=document.getElementById('sb'),btxt=document.getElementById('sbt'),st=document.getElementById('st'),busy=false;
+var F={name:['f-name','e-name'],email:['f-email','e-email'],phone:['f-phone','e-phone'],destinationCity:['f-city','e-city']};
+function clean(v){return String(v||'').replace(/[\u0000-\u001F\u007F-\u009F]/g,' ').replace(/[<>]/g,'').replace(/\s+/g,' ').trim()}
+function validate(d){
+ var e={};
+ if(!d.name)e.name='Please enter your name.';
+ if(!d.email)e.email='Please enter your email address.';
+ else if(!/^[A-Za-z0-9][A-Za-z0-9._%+\-]*@[A-Za-z0-9](?:[A-Za-z0-9.\-]*[A-Za-z0-9])?\.[A-Za-z]{2,}$/.test(d.email))e.email='Please enter a valid email address.';
+ var dg=d.phone.replace(/\D/g,'').length;
+ if(!d.phone)e.phone='Please enter your phone number.';
+ else if(!/^\+?[0-9][0-9 ()\-.]*$/.test(d.phone)||dg<7||dg>15)e.phone='Please enter a valid phone number.';
+ if(!d.destinationCity)e.destinationCity='Please enter the destination city.';
+ return e;
+}
+function showErrors(e){Object.keys(F).forEach(function(k){var i=document.getElementById(F[k][0]);document.getElementById(F[k][1]).textContent=e&&e[k]||'';i.setAttribute('aria-invalid',e&&e[k]?'true':'false')})}
+function status(t,c){st.className='st '+(c||'');st.textContent=t||''}
+function lock(on){busy=on;btn.disabled=on;btxt.textContent=on?'Sending…':'Send Wholesale Enquiry'}
+
+function viaFetch(data){
+ var c=new AbortController(),t=setTimeout(function(){c.abort()},TIMEOUT_MS);
+ return fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:new URLSearchParams(data),redirect:'follow',signal:c.signal})
+  .then(function(r){clearTimeout(t);if(!r.ok)throw new Error('http');return r.json()});
+}
+function viaIframe(data){
+ return new Promise(function(res,rej){
+  var id='r'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  var f=document.createElement('iframe');f.name=id;f.hidden=true;f.title='Submission';
+  var fm=document.createElement('form');fm.method='POST';fm.action=ENDPOINT;fm.target=id;fm.hidden=true;
+  var p=Object.assign({},data,{responseMode:'iframe',requestId:id});
+  Object.keys(p).forEach(function(k){var i=document.createElement('input');i.type='hidden';i.name=k;i.value=p[k];fm.appendChild(i)});
+  var t;
+  function end(fn,v){clearTimeout(t);window.removeEventListener('message',on);f.remove();fm.remove();fn(v)}
+  function on(e){
+   var h='';try{h=new URL(e.origin).hostname}catch(x){}
+   if(!(/(^|\.)googleusercontent\.com$/.test(h)||h==='script.google.com'))return;
+   var d=e.data;if(d&&d.type==='raion-enquiry-result'&&d.requestId===id)end(res,d);
+  }
+  window.addEventListener('message',on);
+  t=setTimeout(function(){end(rej,new Error('timeout'))},TIMEOUT_MS);
+  document.body.appendChild(f);document.body.appendChild(fm);fm.submit();
+ });
+}
+
+form.addEventListener('submit',function(ev){
+ ev.preventDefault();
+ if(busy)return; // block duplicate submissions
+ var d={name:clean(form.name.value),email:clean(form.email.value),phone:clean(form.phone.value),destinationCity:clean(form.destinationCity.value)};
+ var e=validate(d);showErrors(e);status('');
+ var first=Object.keys(e)[0];
+ if(first){document.getElementById(F[first][0]).focus();return}
+ lock(true);
+ (SUBMIT_MODE==='iframe'?viaIframe(d):viaFetch(d)).then(function(r){
+  if(r&&r.success===true){status(r.message||'Thank you! Your enquiry has been received.','ok');form.reset();showErrors(null)}
+  else{if(r&&r.errors)showErrors(r.errors);status((r&&r.message)||'Your enquiry could not be saved. Please try again.','bad')}
+ }).catch(function(){
+  status('We could not confirm that your enquiry was received. Please try again in a moment, or contact us on WhatsApp at +91 9489135189.','bad');
+ }).then(function(){lock(false)});
+});
+})();
+</script>
+</body>
+</html>
